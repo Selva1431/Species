@@ -1,4 +1,4 @@
-import productsData from './product.json';import React,{useState,useEffect} from 'react';import{createRoot}from'react-dom/client';import './style.css';import productsData from './products.json';
+import React,{useState,useEffect} from 'react';import{createRoot}from'react-dom/client';import './style.css';import productsData from './products.json';
 const money=n=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR'}).format(n);const empty={name:'',category:'Powders',weight:'100g',price:0,stock:0,icon:'🌿'};
 function readCart(){try{const saved=JSON.parse(localStorage.getItem('spicehub-static-cart-v1')||'{}');return Object.fromEntries(Object.entries(saved||{}).filter(([id,q])=>/^\d+$/.test(id)&&Number.isInteger(q)&&q>0&&q<=100));}catch{return {};}}
 const trackingStages=[['PLACED','Order placed','Your order has been received.'],['PACKED','Packed','Your spices are packed and ready.'],['SHIPPED','Shipped','Your order is on its way.'],['DELIVERED','Delivered','Your order has been delivered.']];
