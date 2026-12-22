@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "name": "Black Pepper",
+    "category": "Whole Spices",
+    "price": 120.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 2,
+    "name": "Green Cardamom",
+    "category": "Whole Spices",
+    "price": 240.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 3,
+    "name": "Cinnamon",
+    "category": "Whole Spices",
+    "price": 90.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 4,
+    "name": "Cumin Seeds",
+    "category": "Whole Spices",
+    "price": 75.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 5,
+    "name": "Coriander Seeds",
+    "category": "Whole Spices",
+    "price": 45.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 6,
+    "name": "Mustard Seeds",
+    "category": "Whole Spices",
+    "price": 35.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 7,
+    "name": "Fennel Seeds",
+    "category": "Whole Spices",
+    "price": 80.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 8,
+    "name": "Fenugreek Seeds",
+    "category": "Whole Spices",
+    "price": 40.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 9,
+    "name": "Cloves",
+    "category": "Whole Spices",
+    "price": 180.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 10,
+    "name": "Star Anise",
+    "category": "Whole Spices",
+    "price": 150.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 11,
+    "name": "Bay Leaf",
+    "category": "Whole Spices",
+    "price": 60.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 12,
+    "name": "Black Cardamom",
+    "category": "Whole Spices",
+    "price": 220.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 13,
+    "name": "Nutmeg",
+    "category": "Whole Spices",
+    "price": 160.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 14,
+    "name": "Mace",
+    "category": "Whole Spices",
+    "price": 280.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 15,
+    "name": "Dry Ginger",
+    "category": "Whole Spices",
+    "price": 95.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 16,
+    "name": "Ajwain",
+    "category": "Whole Spices",
+    "price": 145.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 17,
+    "name": "Nigella Seeds",
+    "category": "Whole Spices",
+    "price": 150.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 18,
+    "name": "Caraway Seeds",
+    "category": "Whole Spices",
+    "price": 155.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 19,
+    "name": "Dill Seeds",
+    "category": "Whole Spices",
+    "price": 160.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 20,
+    "name": "Celery Seeds",
+    "category": "Whole Spices",
+    "price": 70.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 21,
+    "name": "Poppy Seeds",
+    "category": "Whole Spices",
+    "price": 75.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 22,
+    "name": "Sesame Seeds",
+    "category": "Whole Spices",
+    "price": 80.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 23,
+    "name": "Anise Seeds",
+    "category": "Whole Spices",
+    "price": 85.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 24,
+    "name": "Juniper Berries",
+    "category": "Whole Spices",
+    "price": 90.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 25,
+    "name": "Long Pepper",
+    "category": "Whole Spices",
+    "price": 95.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 26,
+    "name": "Turmeric Powder",
+    "category": "Spice Powders",
+    "price": 65.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 27,
+    "name": "Red Chilli Powder",
+    "category": "Spice Powders",
+    "price": 85.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 28,
+    "name": "Kashmiri Chilli Powder",
+    "category": "Spice Powders",
+    "price": 110.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 29,
+    "name": "Coriander Powder",
+    "category": "Spice Powders",
+    "price": 55.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 30,
+    "name": "Cumin Powder",
+    "category": "Spice Powders",
+    "price": 85.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 31,
+    "name": "Black Pepper Powder",
+    "category": "Spice Powders",
+    "price": 140.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 32,
+    "name": "Garlic Powder",
+    "category": "Spice Powders",
+    "price": 90.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 33,
+    "name": "Ginger Powder",
+    "category": "Spice Powders",
+    "price": 100.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 34,
+    "name": "Asafoetida",
+    "category": "Spice Powders",
+    "price": 190.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 35,
+    "name": "Onion Powder",
+    "category": "Spice Powders",
+    "price": 115.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 36,
+    "name": "Amchur Powder",
+    "category": "Spice Powders",
+    "price": 120.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 37,
+    "name": "Paprika",
+    "category": "Spice Powders",
+    "price": 125.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 38,
+    "name": "Cinnamon Powder",
+    "category": "Spice Powders",
+    "price": 130.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 39,
+    "name": "Clove Powder",
+    "category": "Spice Powders",
+    "price": 135.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 40,
+    "name": "Nutmeg Powder",
+    "category": "Spice Powders",
+    "price": 140.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 41,
+    "name": "Fennel Powder",
+    "category": "Spice Powders",
+    "price": 145.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 42,
+    "name": "Mustard Powder",
+    "category": "Spice Powders",
+    "price": 150.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 43,
+    "name": "Fenugreek Powder",
+    "category": "Spice Powders",
+    "price": 155.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 44,
+    "name": "Cardamom Powder",
+    "category": "Spice Powders",
+    "price": 160.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 45,
+    "name": "White Pepper Powder",
+    "category": "Spice Powders",
+    "price": 70.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 46,
+    "name": "Beetroot Powder",
+    "category": "Spice Powders",
+    "price": 75.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 47,
+    "name": "Curry Leaf Powder",
+    "category": "Spice Powders",
+    "price": 80.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 48,
+    "name": "Tamarind Powder",
+    "category": "Spice Powders",
+    "price": 85.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 49,
+    "name": "Lemon Peel Powder",
+    "category": "Spice Powders",
+    "price": 90.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 50,
+    "name": "Smoked Paprika",
+    "category": "Spice Powders",
+    "price": 95.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 51,
+    "name": "Garam Masala",
+    "category": "Masala Blends",
+    "price": 110.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 52,
+    "name": "Sambar Powder",
+    "category": "Masala Blends",
+    "price": 65.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 53,
+    "name": "Rasam Powder",
+    "category": "Masala Blends",
+    "price": 60.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 54,
+    "name": "Biryani Masala",
+    "category": "Masala Blends",
+    "price": 95.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 55,
+    "name": "Chicken Masala",
+    "category": "Masala Blends",
+    "price": 85.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 56,
+    "name": "Curry Masala",
+    "category": "Masala Blends",
+    "price": 75.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 57,
+    "name": "Fish Masala",
+    "category": "Masala Blends",
+    "price": 100.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 58,
+    "name": "Mutton Masala",
+    "category": "Masala Blends",
+    "price": 105.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 59,
+    "name": "Pav Bhaji Masala",
+    "category": "Masala Blends",
+    "price": 110.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 60,
+    "name": "Chaat Masala",
+    "category": "Masala Blends",
+    "price": 115.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 61,
+    "name": "Chole Masala",
+    "category": "Masala Blends",
+    "price": 120.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 62,
+    "name": "Rajma Masala",
+    "category": "Masala Blends",
+    "price": 125.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 63,
+    "name": "Tandoori Masala",
+    "category": "Masala Blends",
+    "price": 130.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 64,
+    "name": "Tikka Masala",
+    "category": "Masala Blends",
+    "price": 135.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 65,
+    "name": "Kitchen King Masala",
+    "category": "Masala Blends",
+    "price": 140.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 66,
+    "name": "Pani Puri Masala",
+    "category": "Masala Blends",
+    "price": 145.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 67,
+    "name": "Tea Masala",
+    "category": "Masala Blends",
+    "price": 150.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 68,
+    "name": "Pickle Masala",
+    "category": "Masala Blends",
+    "price": 155.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 69,
+    "name": "Idli Podi",
+    "category": "Masala Blends",
+    "price": 160.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 70,
+    "name": "Paruppu Podi",
+    "category": "Masala Blends",
+    "price": 70.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 71,
+    "name": "Kootu Masala",
+    "category": "Masala Blends",
+    "price": 75.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 72,
+    "name": "Korma Masala",
+    "category": "Masala Blends",
+    "price": 80.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 73,
+    "name": "Vindaloo Masala",
+    "category": "Masala Blends",
+    "price": 85.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 74,
+    "name": "Madras Curry Powder",
+    "category": "Masala Blends",
+    "price": 90.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 75,
+    "name": "Panch Phoron",
+    "category": "Masala Blends",
+    "price": 95.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 76,
+    "name": "Oregano",
+    "category": "Herbs & Seasonings",
+    "price": 70.0,
+    "weight": "50g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 77,
+    "name": "Rosemary",
+    "category": "Herbs & Seasonings",
+    "price": 75.0,
+    "weight": "50g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 78,
+    "name": "Thyme",
+    "category": "Herbs & Seasonings",
+    "price": 80.0,
+    "weight": "50g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 79,
+    "name": "Basil",
+    "category": "Herbs & Seasonings",
+    "price": 85.0,
+    "weight": "50g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 80,
+    "name": "Parsley",
+    "category": "Herbs & Seasonings",
+    "price": 90.0,
+    "weight": "50g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 81,
+    "name": "Mint",
+    "category": "Herbs & Seasonings",
+    "price": 95.0,
+    "weight": "50g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 82,
+    "name": "Dried Dill",
+    "category": "Herbs & Seasonings",
+    "price": 100.0,
+    "weight": "50g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 83,
+    "name": "Sage",
+    "category": "Herbs & Seasonings",
+    "price": 105.0,
+    "weight": "50g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 84,
+    "name": "Marjoram",
+    "category": "Herbs & Seasonings",
+    "price": 110.0,
+    "weight": "50g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 85,
+    "name": "Tarragon",
+    "category": "Herbs & Seasonings",
+    "price": 115.0,
+    "weight": "50g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 86,
+    "name": "Pizza Seasoning",
+    "category": "Herbs & Seasonings",
+    "price": 120.0,
+    "weight": "50g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 87,
+    "name": "Italian Seasoning",
+    "category": "Herbs & Seasonings",
+    "price": 125.0,
+    "weight": "50g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 88,
+    "name": "Mixed Herbs",
+    "category": "Herbs & Seasonings",
+    "price": 130.0,
+    "weight": "50g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 89,
+    "name": "Chilli Flakes",
+    "category": "Herbs & Seasonings",
+    "price": 135.0,
+    "weight": "50g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 90,
+    "name": "Lemongrass",
+    "category": "Herbs & Seasonings",
+    "price": 140.0,
+    "weight": "50g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 91,
+    "name": "Saffron",
+    "category": "Premium Spices",
+    "price": 350.0,
+    "weight": "1g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 92,
+    "name": "Vanilla Beans",
+    "category": "Premium Spices",
+    "price": 250.0,
+    "weight": "10g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 93,
+    "name": "White Pepper",
+    "category": "Premium Spices",
+    "price": 80.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 94,
+    "name": "Pink Salt",
+    "category": "Premium Spices",
+    "price": 85.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 95,
+    "name": "Black Salt",
+    "category": "Premium Spices",
+    "price": 90.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 96,
+    "name": "Sumac",
+    "category": "Premium Spices",
+    "price": 95.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 97,
+    "name": "Zaatar",
+    "category": "Premium Spices",
+    "price": 100.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 98,
+    "name": "Sichuan Pepper",
+    "category": "Premium Spices",
+    "price": 105.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 99,
+    "name": "Allspice",
+    "category": "Premium Spices",
+    "price": 110.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  },
+  {
+    "id": 100,
+    "name": "Kaffir Lime Leaves",
+    "category": "Premium Spices",
+    "price": 115.0,
+    "weight": "100g",
+    "stock": 100,
+    "icon": "🌿"
+  }
+]
